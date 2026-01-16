@@ -1,0 +1,18 @@
+import random
+
+user = input("rock, paper, or scissors: ")
+computer = random.choice(["rock", "paper", "scissors"])
+
+print("You:", user)
+print("Computer:", computer)
+
+if user == computer:
+    print("tie")
+elif user == "rock" and computer == "scissors":
+    print("win")
+elif user == "paper" and computer == "rock":
+    print("win")
+elif user == "scissors" and computer == "paper":
+    print("win")
+else:
+    print("lose")
